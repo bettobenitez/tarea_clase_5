@@ -1,0 +1,16 @@
+tarea_clase_5_dbt:
+  outputs:
+    dev:
+      type: duckdb
+      path: "md:airbyte_curso"
+      extensions:
+      - motherduck
+      motherduck_token: "{{ env_var('MOTHERDUCK_TOKEN') }}"
+      threads: 1
+
+    prod:
+      type: duckdb
+      path: prod.duckdb
+      threads: 4
+
+  target: dev

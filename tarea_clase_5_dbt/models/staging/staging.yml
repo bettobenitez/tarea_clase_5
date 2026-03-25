@@ -1,0 +1,51 @@
+version: 2
+
+models:
+  - name: stg_paises
+    description: "Modelo staging de países desde REST Countries"
+
+    columns:
+      - name: country_code_2
+        description: "Código ISO alpha-2"
+        tests:
+          - not_null
+          - unique
+
+      - name: country_code_3
+        description: "Código ISO alpha-3"
+        tests:
+          - not_null
+          - unique
+
+      - name: nombre_pais
+        description: "Nombre común del país"
+        tests:
+          - not_null
+
+      - name: nombre_oficial_pais
+        description: "Nombre oficial del país"
+
+      - name: capital_name
+        description: "Capital principal"
+
+      - name: region
+        description: "Región del país"
+
+      - name: subregion
+        description: "Subregión del país"
+
+      - name: population
+        description: "Población total"
+  - name: stg_clima
+    columns:
+      - name: city_id
+        description: "Nombre oficial del país"
+
+      - name: city_name
+        description: "Capital principal"
+
+      - name: country_code_2
+        description: "Región del país"
+
+      - name: observed_at_unix
+        description: "Subregión del país"

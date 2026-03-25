@@ -1,0 +1,7 @@
+version: 2
+
+models:
+  - name: int_campo_paises
+    description: "Capa intermediate con campos analíticos de países"
+  - name: int_paises_clima
+    description: "Modelo intermedio que enriquece el clima actual con atributos del país"

@@ -1,0 +1,34 @@
+version: 2
+
+models:
+  - name: dim_paises
+    description: "Dimensión analítica de países"
+    columns:
+      - name: country_code_2
+        tests:
+          - not_null
+          - unique
+
+      - name: nombre_pais
+        tests:
+          - not_null
+
+      - name: region
+        tests:
+          - not_null
+
+  - name: idioma_paises
+    description: "Idiomas por país"
+
+  - name: moneda_paises
+    description: "Monedas por país"
+    
+  - name: obt_paises_clima
+    description: "One Big Table con clima actual enriquecido con datos del país"
+    columns:
+      - name: city_id
+        tests: [not_null]
+      - name: city_name
+        tests: [not_null]
+      - name: country_code_2
+        tests: [not_null]    

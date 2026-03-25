@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: airbyte_restcountries
+    schema: main
+    tables:
+      - name: paises
+        description: "Tabla raw de países cargada desde REST Countries por Airbyte en MotherDuck"
+  - name: airbyte_openweather
+    schema: main
+    tables:
+      - name: clima
+        identifier: onecall
+        description: "Tabla raw de clima cargada desde OpenWeather"
